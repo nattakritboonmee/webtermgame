@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    font-family: 'Anuphan', sans-serif;
+    background-color: var(--light-bg);
+}
+.Bodyfreefire{
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 15px;
+    margin: 15px;
+}
+.Bodyfreefire{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.layout{
+    display: flex;
+    gap: 70px;
+}
+.gameproduct{
+    max-width: 300px;
+    width: 100%;
+}
+.gameproduct img{
+    width: 100%;
+    height: 400px;
+    border-radius: 20px;
+    box-shadow: 1px 2px 1px gray;
+}
+.price{
+   
+    max-width: 1200px;
+    width: 100%;
+}
+.Boxprice{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(180px,1fr)); 
+    gap: 50px;
+    max-width: 1000px;
+    width: 100%;
+    padding: 10px;
+    padding-right: 20px;
+    border: 1px solid rgba(228, 228, 228, 0.527);
+    border-radius: 20px;
+    box-shadow: 1px 1px 5px gray ;
+    row-gap: 5px;
+   
+
+
+} 
+.cardpricegame{
+    
+    border-radius: 3px;
+    padding: 20px;
+    
+}
+.cardpricegame:hover{
+    transform: translateY(-3px);
+}
+.cardprice{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid rgba(143, 143, 143, 0.274);
+    padding: 10px;
+    border-radius: 10px;
+    width: 100%;
+    margin-top: 0;
+}
+.cardprice:hover{
+    background: rgb(255, 255, 94);
+    cursor: pointer;
+}
+.diamond{
+    color: rgb(59, 59, 59);
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.baht{
+    color:rgb(255, 174, 0);
+    font-size: 1.2rem;
+}
+
+/* สำหรับ Tablet (จอเล็กกว่า 992px) */
+@media (max-width: 992px) {
+    .layout {
+        gap: 20px;
+    }
+    .gameproduct {
+        flex: 0 0 250px; /* ลดขนาดรูปภาพลงหน่อย */
+    }
+}
+
+/* สำหรับมือถือ (จอเล็กกว่า 768px) */
+@media (max-width: 768px) {
+    .layout {
+        flex-direction: column; /* เปลี่ยนจากแนวนอนเป็นแนวตั้ง */
+        align-items: center;
+    }
+
+    .gameproduct {
+        max-width: 100%;
+        width: 100%;
+        text-align: center;
+    }
+
+    .gameproduct img {
+        max-width: 250px; /* ให้รูปไม่ใหญ่เกินไปบนมือถือ */
+    }
+
+    .Boxprice {
+        grid-template-columns: repeat(2, 1fr); /* บนมือถือให้เรียง 2 คอลัมน์คู่กัน */
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .cardprice {
+        padding: 10px;
+    }
+
+    .diamond, .baht {
+        font-size: 1rem; /* ลดขนาดตัวอักษรลงเล็กน้อย */
+    }
+}
+
+/* สำหรับมือถือจอเล็กมาก (เล็กกว่า 400px) */
+@media (max-width: 400px) {
+    .Boxprice {
+        grid-template-columns: 1fr; /* เรียงแถวเดี่ยวไปเลย */
+    }
+}

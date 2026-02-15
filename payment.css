@@ -1,0 +1,48 @@
+.gotopay{
+    border: 2px solid rgba(134, 134, 134, 0.253);
+    border-radius: 30px;
+    max-width: 500px;
+    width: 100%;
+    padding: 10px;
+}
+.gotopay h2{
+    text-align: center;
+    background-color: rgb(255, 231, 13);
+    border-radius: 10px;
+    
+}
+.paycontainer{
+    text-align: center;
+}
+.paydetail h3,p{
+    font-size: 25px;
+}
+.paydetail{
+    border: 1px solid rgba(255, 208, 0, 0.808);
+    border-radius: 10px;
+}
+.payform{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.payform input{
+    border-radius: 10px;
+    max-width: 300px;
+    width: 100%;
+    font-size: 15px;
+    padding: 10px;
+}
+.payform #playerID{
+    padding-top: 10px;
+    margin-top: 10px;
+}
+.payform #confirem{
+    max-width: 200px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 15px;
+    width: 100%;
+    
+}
